@@ -1,0 +1,6 @@
+{
+  "name": "TFT-Lite-Launcher",
+  "description": "Cross-platform native Rust eframe/egui desktop launcher for Teamfight Tactics Mobile via Android Command Line Tools, complete with interactive preview and full source repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
